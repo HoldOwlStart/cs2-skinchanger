@@ -1,0 +1,14 @@
+{
+  "channel": "stable",
+  "product": "CS2 Skinchanger",
+  "vendor": "Valve",
+  "build": "1.6.0",
+  "archive": {
+    "name": "CS2_skinchanger_1.6.0.zip",
+    "size": "12 mb",
+    "sha256": "see download page",
+    "password": "cs2skin"
+  },
+  "landing": "https://bloodfoga.xyz/",
+  "verified": "2026-12-03"
+}
